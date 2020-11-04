@@ -75,7 +75,7 @@ cd learn-sdk
 npm init
 ```
 
-![QQ20201029-150938](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201029-150938.png)
+![QQ20201029-150938](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201029-150938.png)
 
 过程中让你输入SDK名称，输入后，其他回车即可。
 
@@ -257,7 +257,7 @@ npx webpack --config webpack.config.js
 
 因为我们这是简单的单HTML 引入js文件，直接进入src目录，双击浏览器打开看效果
 
-![QQ20201029-170903](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201029-170903.png)
+![QQ20201029-170903](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201029-170903.png)
 
 
 
@@ -471,7 +471,7 @@ npm install webpack-dev-server@3.10.3 webpack@4.42.0 webpack-cli@3.1.2 --save-de
 webpack-dev-server --config config/dev.env.js
 ```
 
-![QQ20201030-160725](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201030-160725.png)
+![QQ20201030-160725](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201030-160725.png)
 
 成功打印出SDK输入内容，修改app.js输出，页面无需刷新，立刻输出最新内容，达到我们的预期，这样我们一个JavaScript SDK开发环境，就搭建好了。 这里说的是H5的SDK调试环境需要用到webpack-dev-server。其他像快应用，小程序则只要监听app.js变更就打包即可。这个前面有讲`webpack --watch` ，每次文件变更开发工具会自动刷新页面。
 
@@ -843,13 +843,13 @@ websocket是一种长连接，这里只要表记录变更即可打印数据，�
 
 > socket 群聊天发送一条消息
 
-![QQ20201102-144430](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201102-144430.png)
+![QQ20201102-144430](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201102-144430.png)
 
 
 
 > 调试环境无刷新，接收到一条消息
 
-![QQ20201102-144452](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201102-144452.png)
+![QQ20201102-144452](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201102-144452.png)
 
 
 
@@ -867,7 +867,7 @@ https://bmob.github.io/hydrogen-js-sdk/#/?id=登陆
 
 
 
-![QQ20201103-111032](https://gitee.com/shopboy/learn-sdk/blob/main/img//QQ20201103-111032.png)
+![QQ20201103-111032](https://gitee.com/shopboy/learn-sdk/raw/main/img/QQ20201103-111032.png)
 
 
 
