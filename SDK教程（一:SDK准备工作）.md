@@ -1,5 +1,3 @@
-# 如何从零自己编写一个JavaScript语言 SDK
-
 ## 前言
 
 由于疫情等个人原因，一年没更新文章，在我开发的JS SDK上有许多人想有一些个性需求，问我SDK 怎么开发，今天再一次遇到，对此准备写一系列文章讲解从零开始开发一个跨平台SDK。
@@ -266,5 +264,3 @@ npx webpack --config webpack.config.js
 
 
 大家注意没有，如果每次都需要执行```npx webpack --config webpack.config.js``` 去打包一次SDK才能刷新h5看效果，非常麻烦。
-
-
